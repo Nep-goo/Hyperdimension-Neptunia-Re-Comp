@@ -1,0 +1,47 @@
+name: Problem report
+description: Something is broken, looks wrong or runs badly
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for testing. Please make a report file first: launcher, page **GAME**, **Report a problem**.
+        Do not attach or link game files.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What were you doing, what did you see, and what did you expect?
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where in the game?
+      placeholder: "Chapter 2, dungeon, second battle"
+    validations:
+      required: true
+  - type: dropdown
+    id: again
+    attributes:
+      label: Does it happen again?
+      options: ["Every time", "Sometimes", "Only once", "Not tried"]
+    validations:
+      required: true
+  - type: dropdown
+    id: fps30
+    attributes:
+      label: Does it also happen with "Dungeons and battles" at 30 fps?
+      options: ["Yes", "No", "Not tried"]
+  - type: input
+    id: mods
+    attributes:
+      label: Mods in use
+      placeholder: "none"
+  - type: textarea
+    id: file
+    attributes:
+      label: Report file and screenshots
+      description: Drop the .zip from the folder "reports" here.
+    validations:
+      required: true
